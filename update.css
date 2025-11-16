@@ -1,0 +1,9 @@
+body {
+    width: 100%;
+    background: grey;
+}
+.container {
+    align-items: center;
+    box-shadow: 2px 4px 6px black;
+    width: 100%;
+}
